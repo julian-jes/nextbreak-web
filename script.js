@@ -169,6 +169,9 @@ function render(viewModel) {
 
         const number = document.createElement("p");
         number.classList.add("holiday-countdown");
+        if(page.isMessage) {
+            number.classList.add("holiday-countdown-message")
+        }
         number.textContent = page.number;
 
         const label = document.createElement("p");
@@ -225,8 +228,9 @@ function buildViewModel(calendarData, version) {
 
     if(holiday) {
         pages.push({
-            number: "",
-            text: `Enjoy your ${holidayName(holidayIndex - 1)} break!`
+            number: `Enjoy your ${holidayName(holidayIndex - 1)} break!`,
+            text: "",
+            isMessage: true
         });
     }
     for (let i = holidayIndex; i < 5; i++) {
