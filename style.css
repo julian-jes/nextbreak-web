@@ -643,3 +643,59 @@ a:focus {
     transform: scale(0.96);
     filter: brightness(0.85);
 }
+
+@media (min-width: 700px) and (max-height: 850px) {
+    #top-bar {
+        padding: 30px 20px 14px;
+    }
+
+    #title {
+        font-size: clamp(2.2rem, 10.3vh, 3.8rem);
+    }
+
+    #status-text {
+        font-size: clamp(1rem, 4.2vh, 1.3rem);
+    }
+
+    #pager {
+        padding: 14px 0;
+    }
+
+    .holiday-countdown {
+        font-size: clamp(3.7rem, 19.5vh, 6.5rem);
+        line-height: 1.15;
+    }
+
+    .holiday-countdown-message {
+        font-size: clamp(1.9rem, 9.3vh, 3.1rem);
+    }
+
+    .holiday-label {
+        font-size: clamp(1.3rem, 5.6vh, 1.95rem);
+    }
+
+    #next-day-off {
+        font-size: clamp(1rem, 4.2vh, 1.5rem);
+        padding-bottom: 14px;
+    }
+
+    #bottom-bar {
+        padding: 14px 20px;
+    }
+
+    #bottom-bar-inner {
+        gap: 11px;
+    }
+
+    #school-days-left {
+        font-size: clamp(1.3rem, 4.7vh, 1.75rem);
+    }
+
+    #progress-bar {
+        height: 32px;
+    }
+
+    #progress-bar-label {
+        font-size: 1.4rem;
+    }
+}
