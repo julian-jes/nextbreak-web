@@ -326,6 +326,8 @@ body {
     flex: 1;
     touch-action: pan-y;
     padding: 40px 0;
+    -webkit-mask-image: linear-gradient(to right, transparent 0, #000 32px, #000 calc(100% - 32px), transparent 100%);
+    mask-image: linear-gradient(to right, transparent 0, #000 32px, #000 calc(100% - 32px), transparent 100%);
 }
 
 #pager-track {
@@ -348,7 +350,7 @@ body {
     flex-direction: column;
     align-items: center;
     justify-content: center;
-    padding: 0 20px;
+    padding: 0 32px;
 }
 
 #pager-wrapper {
